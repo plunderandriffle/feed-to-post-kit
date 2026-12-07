@@ -1,0 +1,25 @@
+# Feed-to-Post — a Plunder & Riffle Space
+
+> Feed-to-Post watches RSS and Atom feeds a member pastes in and turns every new item into a draft social post. Raw drafts pass a Writers' Room (hook/angle, copy/voice, and a Brand Guardian claims check — facts only from the feed item) before the member can approve them. Approved drafts package into Social Media Studio with the source link as the first comment. Nothing ever auto-posts.
+
+## Live facts (verified 2026-12-07)
+
+- Price: $19 one-time on Whop — LIVE
+- Whop product: prod_3AZovOeZELHdo
+- Whop plan: plan_UyMwsaLL0mzYZ (one_time, $19.00)
+- Checkout: https://whop.com/checkout/plan_UyMwsaLL0mzYZ
+- Landing page: https://www.plunderandriffle.com/feed-to-post
+- Kit page: https://www.plunderandriffle.com/kits/feed-to-post/
+- Kit repo: https://github.com/plunderandriffle/feed-to-post-kit (public, v1.0.0)
+- Purchases grant access only — no credits are bundled.
+
+## How it works
+
+1. The member pastes a feed URL and sets a check cadence (hourly, daily, weekly).
+2. Every new feed item becomes one raw draft, deduped by content fingerprint.
+3. Each draft passes the Writers' Room; only a claims-passed draft can be approved.
+4. The member approves; approved drafts package into Social Media Studio, source link as first comment. Posting stays in Social Media Studio — nothing auto-posts.
+
+## Live proof
+
+Huginn releases feed → first check: 10 items, 10 new, 10 drafts (2026-12-06). One approved draft packaged into Social Media Studio as item 25, nothing posted. Second Check: APPROVED (independent re-check, round 2, 2026-12-07).

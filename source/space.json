@@ -1,0 +1,9 @@
+{
+  "description": "A Space that watches RSS and Atom feeds and turns each new item into a raw draft that must clear a Writers' Room (hook/angle, copy/voice, claims check) before the member can approve it, deduped by content fingerprint, never auto-posted.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": ["feed-to-post-executor"],
+  "name": "Feed-to-Post",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "feed-to-post"
+}

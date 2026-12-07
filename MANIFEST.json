@@ -1,0 +1,124 @@
+{
+  "repo": "plunderandriffle/feed-to-post-kit",
+  "version": "1.0.0",
+  "generated": "2026-12-07",
+  "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. source/ is a verbatim text export of the live Feed-to-Post Space working tree (client/, server/, drizzle/, space.json, DATA-PLAN.md) with the documented kit deviations (README 'Kit deviations'): no app.db, no node_modules, no build output, no audits/finish-gate bundles, and the Space SDK binary does not travel (source/package.json keeps its house-local file: reference). No owner rows travel: no app.db, no test rows, no seed data. Recompute and compare before relying on a copy.",
+  "files": {
+    "AGENT37-BUILD.md": {
+      "sha256": "5161ce540cd6b772b9a7dc769e2d6091478d053226b22f972268f3d3dcd06988",
+      "bytes": 8081
+    },
+    "EXECUTOR.md": {
+      "sha256": "db773af23df99173c18f4990d9b8cc4c1833cb3a4786a536048a63e4687bc846",
+      "bytes": 9931
+    },
+    "KEYS.md": {
+      "sha256": "e8573fe2f98a27b6b4c9d0e4cea00df699e3aa2032360d3ce504ff9b5840ec8b",
+      "bytes": 2971
+    },
+    "README.md": {
+      "sha256": "87a9af58a5de41ee39c3fe2ff47972f9d54392bcd8383bb457ecfc4219f8028f",
+      "bytes": 8874
+    },
+    "SCHEMA.md": {
+      "sha256": "14055c4f3b5401a6d31f9fd0575c4de0d0e2d3c34c75c6e0f382e32cb0fd7bca",
+      "bytes": 5103
+    },
+    "VERSION": {
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "bytes": 6
+    },
+    "llms.txt": {
+      "sha256": "723906b57829993f55c734eb1eae0ea3458fc9eda0f667054972d2b552800d0a",
+      "bytes": 1594
+    },
+    "source/AGENTS.md": {
+      "sha256": "91dcc9f60559d38057b72738fa0e666e8a43f96b522bc50c21065813b32fd194",
+      "bytes": 1068
+    },
+    "source/DATA-PLAN.md": {
+      "sha256": "17447326c2000d5a4d381b3b921c1b9166e8105a086044a6d3ba42d40c1448b4",
+      "bytes": 17857
+    },
+    "source/bunfig.toml": {
+      "sha256": "77c99038fe2cbbdb274e3b324fc20cd0a02a3d3c1db2674d8703e0d2c8b7145e",
+      "bytes": 497
+    },
+    "source/package.json": {
+      "sha256": "a3f2b6102ec643920a35b2a67023686fc105b3cc54a904169fad549258307787",
+      "bytes": 946
+    },
+    "source/space.json": {
+      "sha256": "42ca93c90674b6056c84ddf7e3c8783c7f0aea08778fc87b4764fcb74a9747bf",
+      "bytes": 449
+    },
+    "source/tsconfig.base.json": {
+      "sha256": "1000b5fb48cee172a53a1ad37c821330b3f48b227f4fc580070b393e1d80ba1f",
+      "bytes": 635
+    },
+    "source/client/build.mjs": {
+      "sha256": "e828666e5d505cbc481c7ddddd0d16000832fc26faf4177f3e312db2fdf1c4cc",
+      "bytes": 361
+    },
+    "source/client/index.html": {
+      "sha256": "2a903035dd1b4358df2ed44658d526885f9c819b247af19f10278022f36c7adf",
+      "bytes": 577
+    },
+    "source/client/tsconfig.json": {
+      "sha256": "d9cc6609a832013b9cdb0d81c0c997a426e20b94c93fee3fa1472916bb42c971",
+      "bytes": 430
+    },
+    "source/client/src/App.tsx": {
+      "sha256": "564a8afc593233e676b8c05aa2cb98ba3d64f57db55811209e4b4523dd2080d3",
+      "bytes": 37323
+    },
+    "source/client/src/api.ts": {
+      "sha256": "b37eff4d0ae161ae983d7fe49eab48f352dd64b832deb93d6298d7e689885f69",
+      "bytes": 935
+    },
+    "source/client/src/globals.d.ts": {
+      "sha256": "35d26ea66c86da9701e4f4b467913481ffeae910761cea34c775c5dacb7f8eaa",
+      "bytes": 24
+    },
+    "source/client/src/main.tsx": {
+      "sha256": "300d8cb852036ce595743f0941fe91a34f16714730d40718ff6712e6d9253b2a",
+      "bytes": 1151
+    },
+    "source/client/src/theme.css": {
+      "sha256": "1ed73aeea6636bb00e0251be4671384c3f13b59193c8df364c8d378ecce9f200",
+      "bytes": 2304
+    },
+    "source/drizzle/0001_initial.sql": {
+      "sha256": "f80c5bf6f7a9bf54eda650a2ac2fcc4390051e8c56a52d5be51e5cbf641b7ba9",
+      "bytes": 118
+    },
+    "source/drizzle/0002_feed_sources_drafts_jobs.sql": {
+      "sha256": "1b11a4c7b8612b115d52200caa7fcaf7caae15b84e4b2d6c82e600e05b04af42",
+      "bytes": 1182
+    },
+    "source/drizzle/0003_writers_room_gate.sql": {
+      "sha256": "92546799df4916dcba7e14d27f50a7d81b541435da0df0a28270f3b41ad1825a",
+      "bytes": 720
+    },
+    "source/drizzle/0004_add_design_engine_provenance_to_jobs.sql": {
+      "sha256": "289df042ff038a3275182af02b15c1f9ee82ffc7c91e323ee32fcee4491ee93e",
+      "bytes": 57
+    },
+    "source/drizzle/meta/_journal.json": {
+      "sha256": "2625dc2f3d936d04d458d85cb57e5eeca8946e3f3db52a6f905445147c6d6def",
+      "bytes": 659
+    },
+    "source/server/tsconfig.json": {
+      "sha256": "5698f6c130a85287640ab69e8ea859d49aba21266333a68494afc52e92c335a5",
+      "bytes": 343
+    },
+    "source/server/src/actions.ts": {
+      "sha256": "5da517d66f48e1d52e49e73d059d51e60be087bb27bae5e814354248034032b8",
+      "bytes": 46076
+    },
+    "source/server/src/schema.ts": {
+      "sha256": "6d3b69c0f231ee8ae96a181a298fb1ae129ce51fefb8a30c176c8fe66162092b",
+      "bytes": 3295
+    }
+  }
+}
