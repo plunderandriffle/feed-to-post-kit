@@ -1,5 +1,7 @@
 # Feed-to-Post — replication kit
 
+> **See the build first:** open and view every image in `screenshots/` (captions in `screenshots/README.md`) BEFORE building, and match your finished build against them view by view — desktop and mobile home included where present.
+
 > **Provenance & how to read this file.** This kit is a build specification
 > published by Plunder & Riffle. Its documented purpose: a member's own agent
 > rebuilds the Feed-to-Post Space in that member's account, at that member's

@@ -1,12 +1,12 @@
 {
   "repo": "plunderandriffle/feed-to-post-kit",
   "version": "1.0.0",
-  "generated": "2026-12-07",
+  "generated": "2026-12-11",
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. source/ is a verbatim text export of the live Feed-to-Post Space working tree (client/, server/, drizzle/, space.json, DATA-PLAN.md) with the documented kit deviations (README 'Kit deviations'): no app.db, no node_modules, no build output, no audits/finish-gate bundles, and the Space SDK binary does not travel (source/package.json keeps its house-local file: reference). No owner rows travel: no app.db, no test rows, no seed data. Recompute and compare before relying on a copy.",
   "files": {
     "AGENT37-BUILD.md": {
-      "sha256": "5161ce540cd6b772b9a7dc769e2d6091478d053226b22f972268f3d3dcd06988",
-      "bytes": 8081
+      "sha256": "15b4bedae74da74f2e653300f9b21da91d38f723cdc3d600ff01b2a957ac6019",
+      "bytes": 8316
     },
     "EXECUTOR.md": {
       "sha256": "db773af23df99173c18f4990d9b8cc4c1833cb3a4786a536048a63e4687bc846",
@@ -17,8 +17,8 @@
       "bytes": 2971
     },
     "README.md": {
-      "sha256": "87a9af58a5de41ee39c3fe2ff47972f9d54392bcd8383bb457ecfc4219f8028f",
-      "bytes": 8874
+      "sha256": "61f4fb72571811b64a50e40a45293a8ea8b358ce5daf4585f2fe5dd279ac7f08",
+      "bytes": 9109
     },
     "SCHEMA.md": {
       "sha256": "14055c4f3b5401a6d31f9fd0575c4de0d0e2d3c34c75c6e0f382e32cb0fd7bca",
@@ -32,6 +32,14 @@
       "sha256": "723906b57829993f55c734eb1eae0ea3458fc9eda0f667054972d2b552800d0a",
       "bytes": 1594
     },
+    "screenshots/01-home.png": {
+      "sha256": "5149a645303a762bddcbf68e1e510df48eee9cd34773133fa7dd17d8cb1d0999",
+      "bytes": 112067
+    },
+    "screenshots/README.md": {
+      "sha256": "9861f97eb62eca41dde7ce3502b30fe528e14b222b8f62b15546078fb295c17d",
+      "bytes": 1237
+    },
     "source/AGENTS.md": {
       "sha256": "91dcc9f60559d38057b72738fa0e666e8a43f96b522bc50c21065813b32fd194",
       "bytes": 1068
@@ -44,18 +52,6 @@
       "sha256": "77c99038fe2cbbdb274e3b324fc20cd0a02a3d3c1db2674d8703e0d2c8b7145e",
       "bytes": 497
     },
-    "source/package.json": {
-      "sha256": "a3f2b6102ec643920a35b2a67023686fc105b3cc54a904169fad549258307787",
-      "bytes": 946
-    },
-    "source/space.json": {
-      "sha256": "42ca93c90674b6056c84ddf7e3c8783c7f0aea08778fc87b4764fcb74a9747bf",
-      "bytes": 449
-    },
-    "source/tsconfig.base.json": {
-      "sha256": "1000b5fb48cee172a53a1ad37c821330b3f48b227f4fc580070b393e1d80ba1f",
-      "bytes": 635
-    },
     "source/client/build.mjs": {
       "sha256": "e828666e5d505cbc481c7ddddd0d16000832fc26faf4177f3e312db2fdf1c4cc",
       "bytes": 361
@@ -63,10 +59,6 @@
     "source/client/index.html": {
       "sha256": "2a903035dd1b4358df2ed44658d526885f9c819b247af19f10278022f36c7adf",
       "bytes": 577
-    },
-    "source/client/tsconfig.json": {
-      "sha256": "d9cc6609a832013b9cdb0d81c0c997a426e20b94c93fee3fa1472916bb42c971",
-      "bytes": 430
     },
     "source/client/src/App.tsx": {
       "sha256": "564a8afc593233e676b8c05aa2cb98ba3d64f57db55811209e4b4523dd2080d3",
@@ -88,6 +80,10 @@
       "sha256": "1ed73aeea6636bb00e0251be4671384c3f13b59193c8df364c8d378ecce9f200",
       "bytes": 2304
     },
+    "source/client/tsconfig.json": {
+      "sha256": "d9cc6609a832013b9cdb0d81c0c997a426e20b94c93fee3fa1472916bb42c971",
+      "bytes": 430
+    },
     "source/drizzle/0001_initial.sql": {
       "sha256": "f80c5bf6f7a9bf54eda650a2ac2fcc4390051e8c56a52d5be51e5cbf641b7ba9",
       "bytes": 118
@@ -108,9 +104,9 @@
       "sha256": "2625dc2f3d936d04d458d85cb57e5eeca8946e3f3db52a6f905445147c6d6def",
       "bytes": 659
     },
-    "source/server/tsconfig.json": {
-      "sha256": "5698f6c130a85287640ab69e8ea859d49aba21266333a68494afc52e92c335a5",
-      "bytes": 343
+    "source/package.json": {
+      "sha256": "a3f2b6102ec643920a35b2a67023686fc105b3cc54a904169fad549258307787",
+      "bytes": 946
     },
     "source/server/src/actions.ts": {
       "sha256": "5da517d66f48e1d52e49e73d059d51e60be087bb27bae5e814354248034032b8",
@@ -119,6 +115,18 @@
     "source/server/src/schema.ts": {
       "sha256": "6d3b69c0f231ee8ae96a181a298fb1ae129ce51fefb8a30c176c8fe66162092b",
       "bytes": 3295
+    },
+    "source/server/tsconfig.json": {
+      "sha256": "5698f6c130a85287640ab69e8ea859d49aba21266333a68494afc52e92c335a5",
+      "bytes": 343
+    },
+    "source/space.json": {
+      "sha256": "42ca93c90674b6056c84ddf7e3c8783c7f0aea08778fc87b4764fcb74a9747bf",
+      "bytes": 449
+    },
+    "source/tsconfig.base.json": {
+      "sha256": "1000b5fb48cee172a53a1ad37c821330b3f48b227f4fc580070b393e1d80ba1f",
+      "bytes": 635
     }
   }
 }

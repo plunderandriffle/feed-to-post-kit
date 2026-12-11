@@ -1,5 +1,7 @@
 # Build Feed-to-Post outside Muse — Agent37 / any-agent path
 
+> **See the build first:** open and view every image in `screenshots/` (captions in `screenshots/README.md`) BEFORE building, and match your finished build against them view by view — desktop and mobile home included where present.
+
 ## Standing brief (load this first, verbatim rules)
 
 You are building Feed-to-Post for its owner, on your own
